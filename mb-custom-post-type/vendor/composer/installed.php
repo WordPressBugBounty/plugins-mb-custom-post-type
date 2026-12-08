@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpmetabox/mb-custom-post-type',
-        'pretty_version' => '2.13.2',
-        'version' => '2.13.2.0',
-        'reference' => 'b71e8b0147af118672b6d2e65440891884260e02',
+        'pretty_version' => '2.13.3',
+        'version' => '2.13.3.0',
+        'reference' => 'e9987b5afcd727da48866ccae18041126847fb87',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'wpmetabox/mb-custom-post-type' => array(
-            'pretty_version' => '2.13.2',
-            'version' => '2.13.2.0',
-            'reference' => 'b71e8b0147af118672b6d2e65440891884260e02',
+            'pretty_version' => '2.13.3',
+            'version' => '2.13.3.0',
+            'reference' => 'e9987b5afcd727da48866ccae18041126847fb87',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
